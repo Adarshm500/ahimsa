@@ -26,6 +26,13 @@
     .link small { display: block; color: var(--muted); font-size: .88rem; }
     .print-card { margin-top: 1rem; border: 2px solid var(--green); }
     .join { padding: 1rem; background: var(--sage); border-radius: .65rem; }
+    .evidence-list { display: grid; gap: .55rem; margin-top: .75rem; }
+    .evidence-list details { border: 1px solid var(--line); border-radius: .5rem; background: #fffef8; }
+    .evidence-list summary { padding: .75rem .9rem; min-height: 44px; cursor: pointer; color: var(--green); font-weight: 700; }
+    .evidence-list summary:focus-visible { outline: 3px solid var(--green); outline-offset: 2px; }
+    .evidence-answer { padding: 0 .9rem .85rem; }
+    .evidence-answer a { color: var(--green); text-underline-offset: .15em; }
+    .evidence-answer ul { list-style: disc; padding-left: 1.15rem; gap: .3rem; }
   </style>
 </head>
 <body>
@@ -55,8 +62,76 @@
         <li><a class="link" href="https://youtu.be/QbSJLMwz3cY?t=2071"><strong>Supplements on a vegan diet</strong><small>Arvind Animal Activist · video from 34:31</small></a></li>
         <li><a class="link" href="https://www.animalsaveindia.org/plant-based-starter-kit"><strong>Indian vegan starter kit</strong><small>Meal plans and recipes · English and हिंदी</small></a></li>
         <li><a class="link" href="https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/the-vegan-diet/"><strong>Vitamin B12, vitamin D and other nutrients</strong><small>NHS · practical vegan nutrition guidance</small></a></li>
-        <li><a class="link" href="https://www.sciencedirect.com/science/article/pii/S2212267225000425"><strong>Can a vegan diet meet adult nutrition needs?</strong><small>Academy of Nutrition and Dietetics · position paper</small></a></li>
+        <li><a class="link" href="#evidence"><strong>Common vegan nutrition questions</strong><small>Peer-reviewed research you can read and share</small></a></li>
       </ul>
+    </section>
+
+    <section id="evidence" aria-labelledby="evidence-heading">
+      <h2 id="evidence-heading">What does the research say?</h2>
+      <p>Open a question for a short answer and direct links to the research. Share the paper when someone asks where the claim comes from.</p>
+      <div class="evidence-list">
+        <details>
+          <summary>Can a vegan diet meet adults’ nutrition needs?</summary>
+          <div class="evidence-answer">
+            <p>The Academy of Nutrition and Dietetics concludes that a well planned vegan diet can meet nutrient needs for adults who are neither pregnant nor breastfeeding. Planning matters, especially for vitamin B12.</p>
+            <ul><li><a href="https://pubmed.ncbi.nlm.nih.gov/39923894/">Raj and colleagues · Academy position paper (2025)</a></li></ul>
+          </div>
+        </details>
+        <details>
+          <summary>Can you get enough protein and build muscle?</summary>
+          <div class="evidence-answer">
+            <p>Yes. Tofu, soy chunks, dal, and chana can help you meet your protein needs. An adult nutrition review found average protein intakes were lower among vegans than meat eaters but generally within recommended ranges. In a review of randomized trials, soy and milk protein showed no clear difference in muscle mass. Animal protein had a small average advantage when all plant sources were pooled.</p>
+            <ul>
+              <li><a href="https://pubmed.ncbi.nlm.nih.gov/35010904/">Neufingerl and Eilander · systematic review of adult nutrient intake (2022)</a></li>
+              <li><a href="https://pubmed.ncbi.nlm.nih.gov/39813010/">Reid-McCann and colleagues · meta-analysis of muscle and strength trials (2025)</a></li>
+            </ul>
+          </div>
+        </details>
+        <details>
+          <summary>Does the body absorb protein from dal and beans?</summary>
+          <div class="evidence-answer">
+            <p>Yes. Researchers measured how much of the essential amino acids in chana, moong, and yellow peas were digested before reaching the large intestine in Indian adults. The amount varied by legume and amino acid. This small study measured digestion from specific foods. The full diet determines whether you get enough protein and essential amino acids.</p>
+            <ul><li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6766447/">Kashyap and colleagues · human study of legume protein digestibility (2019)</a></li></ul>
+          </div>
+        </details>
+        <details>
+          <summary>Does soy lower testosterone or cause breast growth in men?</summary>
+          <div class="evidence-answer">
+            <p>A meta-analysis of 41 clinical studies found no significant effect of soy or isoflavones on testosterone or estrogen levels in men. It measured hormones. A separate case report described breast enlargement in one man drinking nearly 3 litres of soy milk daily. One case cannot establish the risk from ordinary soy intake.</p>
+            <ul>
+              <li><a href="https://pubmed.ncbi.nlm.nih.gov/33383165/">Reed and colleagues · meta-analysis of clinical studies (2021)</a></li>
+              <li><a href="https://pubmed.ncbi.nlm.nih.gov/18558591/">Martinez and Lewi · single case report on breast enlargement (2008)</a></li>
+            </ul>
+          </div>
+        </details>
+        <details>
+          <summary>Can you absorb enough iron from plants?</summary>
+          <div class="evidence-answer">
+            <p>Plant foods provide nonheme iron, which is generally absorbed less readily than heme iron. Vitamin C can help you absorb more, so try lemon with dal or chana. A review found lower average iron stores in vegetarians than in nonvegetarians. It mainly drew on observational studies.</p>
+            <ul>
+              <li><a href="https://pubmed.ncbi.nlm.nih.gov/27880062/">Haider and colleagues · systematic review and meta-analysis of iron stores (2018)</a></li>
+              <li><a href="https://ods.od.nih.gov/factsheets/Iron-HealthProfessional/">NIH · iron absorption guidance</a></li>
+            </ul>
+          </div>
+        </details>
+        <details>
+          <summary>Which nutrients need planning, especially B12?</summary>
+          <div class="evidence-answer">
+            <p>Plan a reliable source of B12 from fortified foods or a supplement. A review also found that intake or nutrient status for vitamin D, iodine, calcium, zinc, and iron was often lower in people eating plant-based diets. Those group averages can help you plan meals. They cannot tell you whether you personally have a deficiency.</p>
+            <ul>
+              <li><a href="https://pubmed.ncbi.nlm.nih.gov/35010904/">Neufingerl and Eilander · systematic review of nutrient intake and status (2022)</a></li>
+              <li><a href="https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/the-vegan-diet/">NHS · practical vegan nutrition guidance</a></li>
+            </ul>
+          </div>
+        </details>
+        <details>
+          <summary>What about cholesterol and heart health?</summary>
+          <div class="evidence-answer">
+            <p>A meta-analysis of randomized trials found that vegetarian and vegan diets, pooled together, lowered LDL cholesterol by about 0.30 mmol/L on average compared with omnivorous diets. The trials measured blood markers. The review did not establish how many heart attacks those diets might prevent.</p>
+            <ul><li><a href="https://pubmed.ncbi.nlm.nih.gov/37226630/">Koch and colleagues · meta-analysis of 30 randomized trials (2023)</a></li></ul>
+          </div>
+        </details>
+      </div>
     </section>
 
     <section class="join" aria-labelledby="join">
