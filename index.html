@@ -4,6 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Films, vegan food and nutrition resources, and a way to join animal-rights outreach in Varanasi.">
+  <meta name="theme-color" content="#1c4e38">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Start here | Ahimsa Tribe">
+  <meta property="og:description" content="Films, vegan food and nutrition resources, and a way to join animal-rights outreach in Varanasi.">
+  <meta property="og:url" content="https://adarshm500.github.io/ahimsa/">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231c4e38'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-family='Georgia,serif' font-size='34' font-weight='bold' fill='%23f8f8ee'%3EA%3C/text%3E%3C/svg%3E">
   <title>Start here | Ahimsa Tribe</title>
   <style>
     :root { color-scheme: light; --ink: #18231a; --green: #1c4e38; --muted: #48574c; --paper: #f8f8ee; --line: #c0ccbd; --sage: #e2ecdf; }
@@ -14,9 +20,9 @@
     .brand { margin: 0; display: flex; justify-content: space-between; gap: 1rem; color: var(--green); font-weight: 750; }
     .brand span:first-child { letter-spacing: .10em; }
     h1, h2 { font-family: Georgia, serif; color: var(--green); line-height: 1.15; }
-    h1 { font-size: clamp(2.55rem, 10vw, 4.5rem); margin: 1.05rem 0 .55rem; letter-spacing: -.055em; }
+    h1 { font-size: clamp(2.55rem, 10vw, 4.5rem); margin: 1.05rem 0 .55rem; letter-spacing: -.025em; }
     h2 { font-size: 1.64rem; margin: 0 0 .45rem; }
-    header p:last-child, section p { margin: .25rem 0; color: var(--muted); }
+    header p:last-child, section > p { margin: .25rem 0; color: var(--muted); }
     section { margin: 1.4rem 0 0; }
     ul { padding: 0; margin: .75rem 0 0; list-style: none; display: grid; gap: .5rem; }
     .link { display: block; padding: .7rem .9rem; min-height: 44px; border: 1px solid var(--line); border-radius: .5rem; text-decoration: none; color: var(--ink); background: #fffef8; }
@@ -28,9 +34,13 @@
     .join { padding: 1rem; background: var(--sage); border-radius: .65rem; }
     .evidence-list { display: grid; gap: .55rem; margin-top: .75rem; }
     .evidence-list details { border: 1px solid var(--line); border-radius: .5rem; background: #fffef8; }
-    .evidence-list summary { padding: .75rem .9rem; min-height: 44px; cursor: pointer; color: var(--green); font-weight: 700; }
+    .evidence-list summary { padding: .75rem .9rem; min-height: 44px; cursor: pointer; color: var(--green); font-weight: 700; list-style: none; display: flex; justify-content: space-between; align-items: center; gap: .75rem; }
+    .evidence-list summary::-webkit-details-marker { display: none; }
+    .evidence-list summary::after { content: "+"; font-size: 1.2rem; line-height: 1; flex-shrink: 0; }
+    .evidence-list details[open] summary::after { content: "−"; }
     .evidence-list summary:focus-visible { outline: 3px solid var(--green); outline-offset: 2px; }
     .evidence-answer { padding: 0 .9rem .85rem; }
+    .evidence-answer p { margin: .35rem 0 .6rem; color: var(--ink); }
     .evidence-answer a { color: var(--green); text-underline-offset: .15em; }
     .evidence-answer ul { list-style: disc; padding-left: 1.15rem; gap: .3rem; }
   </style>
@@ -48,33 +58,34 @@
       <h2 id="watch">Watch first</h2>
       <p>These films and some archive clips contain graphic footage. <span lang="hi">इनमें परेशान करने वाले दृश्य हो सकते हैं।</span></p>
       <ul>
-        <li><a class="link" href="https://www.youtube.com/watch?v=XhTOLeevtQw"><strong lang="hi">माँ का दूध · हिंदी</strong><small>Maa Ka Doodh · full documentary on YouTube</small></a></li>
-        <li><a class="link" href="https://www.youtube.com/watch?v=q5Y5sMz3RHU"><strong>Maa Ka Doodh · English</strong><small>Mother’s Milk · YouTube may ask you to sign in to verify your age</small></a></li>
-        <li><a class="link" href="https://www.youtube.com/watch?v=8gqwpfEcBjI"><strong>Earthlings · English</strong><small>YouTube may ask you to sign in to verify your age</small></a></li>
-        <li><a class="link" href="https://vegan-archive.vercel.app/?q=cow"><strong>Short videos from Vegan Archive</strong><small lang="hi">गायों पर छोटे वीडियो</small></a></li>
+        <li><a class="link" href="https://www.youtube.com/watch?v=XhTOLeevtQw" target="_blank" rel="noopener noreferrer"><strong lang="hi">माँ का दूध · हिंदी</strong><small>Maa Ka Doodh · full documentary on YouTube</small></a></li>
+        <li><a class="link" href="https://www.youtube.com/watch?v=q5Y5sMz3RHU" target="_blank" rel="noopener noreferrer"><strong>Maa Ka Doodh · English</strong><small>Mother’s Milk · YouTube may ask you to sign in to verify your age</small></a></li>
+        <li><a class="link" href="https://www.youtube.com/watch?v=8gqwpfEcBjI" target="_blank" rel="noopener noreferrer"><strong>Earthlings · English</strong><small>YouTube may ask you to sign in to verify your age</small></a></li>
+        <li><a class="link" href="https://vegan-archive.vercel.app/?q=cow" target="_blank" rel="noopener noreferrer"><strong>Short videos from Vegan Archive</strong><small lang="hi">गायों पर छोटे वीडियो</small></a></li>
       </ul>
     </section>
 
     <section aria-labelledby="food">
       <h2 id="food">Get started with food</h2>
       <ul>
-        <li><a class="link" href="https://youtu.be/QbSJLMwz3cY?t=944"><strong>What a day of vegan meals can look like</strong><small>Arvind Animal Activist · video from 15:44</small></a></li>
-        <li><a class="link" href="https://youtu.be/QbSJLMwz3cY?t=2071"><strong>Supplements on a vegan diet</strong><small>Arvind Animal Activist · video from 34:31</small></a></li>
-        <li><a class="link" href="https://www.animalsaveindia.org/plant-based-starter-kit"><strong>Indian vegan starter kit</strong><small>Meal plans and recipes · English and हिंदी</small></a></li>
-        <li><a class="link" href="https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/the-vegan-diet/"><strong>Vitamin B12, vitamin D and other nutrients</strong><small>NHS · practical vegan nutrition guidance</small></a></li>
-        <li><a class="link" href="#evidence"><strong>Common vegan nutrition questions</strong><small>Peer-reviewed research you can read and share</small></a></li>
+        <li><a class="link" href="https://youtu.be/QbSJLMwz3cY?t=944" target="_blank" rel="noopener noreferrer"><strong>What a day of vegan meals can look like</strong><small>Arvind Animal Activist · video from 15:44 · <span lang="hi">वीगन भोजन का एक दिन</span></small></a></li>
+        <li><a class="link" href="https://youtu.be/QbSJLMwz3cY?t=2071" target="_blank" rel="noopener noreferrer"><strong>Supplements on a vegan diet</strong><small>Arvind Animal Activist · video from 34:31 · <span lang="hi">ज़रूरी सप्लीमेंट्स (B12, D3)</span></small></a></li>
+        <li><a class="link" href="https://www.animalsaveindia.org/plant-based-starter-kit" target="_blank" rel="noopener noreferrer"><strong>Indian vegan starter kit</strong><small>Meal plans and recipes · English and हिंदी</small></a></li>
+        <li><a class="link" href="https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/the-vegan-diet/" target="_blank" rel="noopener noreferrer"><strong>Vitamin B12, vitamin D and other nutrients</strong><small>NHS · practical vegan nutrition guidance · <span lang="hi">पोषण मार्गदर्शिका</span></small></a></li>
+        <li><a class="link" href="#evidence"><strong>Common vegan nutrition questions</strong><small>Peer-reviewed research you can read and share · <span lang="hi">पोषण से जुड़े आम सवाल</span></small></a></li>
       </ul>
     </section>
 
     <section id="evidence" aria-labelledby="evidence-heading">
       <h2 id="evidence-heading">What does the research say?</h2>
       <p>Open a question for a short answer and direct links to the research. Share the paper when someone asks where the claim comes from.</p>
+      <p lang="hi">संक्षिप्त जवाब और शोध के सीधे लिंक देखने के लिए किसी भी सवाल को खोलें।</p>
       <div class="evidence-list">
         <details>
           <summary>Can a vegan diet meet adults’ nutrition needs?</summary>
           <div class="evidence-answer">
             <p>The Academy of Nutrition and Dietetics concludes that a well planned vegan diet can meet nutrient needs for adults who are neither pregnant nor breastfeeding. Planning matters, especially for vitamin B12.</p>
-            <ul><li><a href="https://pubmed.ncbi.nlm.nih.gov/39923894/">Raj and colleagues · Academy position paper (2025)</a></li></ul>
+            <ul><li><a href="https://pubmed.ncbi.nlm.nih.gov/39923894/" target="_blank" rel="noopener noreferrer">Raj and colleagues · Academy position paper (2025)</a></li></ul>
           </div>
         </details>
         <details>
@@ -82,8 +93,8 @@
           <div class="evidence-answer">
             <p>Yes. Tofu, soy chunks, dal, and chana can help you meet your protein needs. An adult nutrition review found average protein intakes were lower among vegans than meat eaters but generally within recommended ranges. In a review of randomized trials, soy and milk protein showed no clear difference in muscle mass. Animal protein had a small average advantage when all plant sources were pooled.</p>
             <ul>
-              <li><a href="https://pubmed.ncbi.nlm.nih.gov/35010904/">Neufingerl and Eilander · systematic review of adult nutrient intake (2022)</a></li>
-              <li><a href="https://pubmed.ncbi.nlm.nih.gov/39813010/">Reid-McCann and colleagues · meta-analysis of muscle and strength trials (2025)</a></li>
+              <li><a href="https://pubmed.ncbi.nlm.nih.gov/35010904/" target="_blank" rel="noopener noreferrer">Neufingerl and Eilander · systematic review of adult nutrient intake (2022)</a></li>
+              <li><a href="https://pubmed.ncbi.nlm.nih.gov/39813010/" target="_blank" rel="noopener noreferrer">Reid-McCann and colleagues · meta-analysis of muscle and strength trials (2025)</a></li>
             </ul>
           </div>
         </details>
@@ -91,7 +102,7 @@
           <summary>Does the body absorb protein from dal and beans?</summary>
           <div class="evidence-answer">
             <p>Yes. Researchers measured how much of the essential amino acids in chana, moong, and yellow peas were digested before reaching the large intestine in Indian adults. The amount varied by legume and amino acid. This small study measured digestion from specific foods. The full diet determines whether you get enough protein and essential amino acids.</p>
-            <ul><li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6766447/">Kashyap and colleagues · human study of legume protein digestibility (2019)</a></li></ul>
+            <ul><li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6766447/" target="_blank" rel="noopener noreferrer">Kashyap and colleagues · human study of legume protein digestibility (2019)</a></li></ul>
           </div>
         </details>
         <details>
@@ -99,21 +110,27 @@
           <div class="evidence-answer">
             <p>A meta-analysis of 41 clinical studies found no significant effect of soy or isoflavones on testosterone or estrogen levels in men. It measured hormones. A separate case report described breast enlargement in one man drinking nearly 3 litres of soy milk daily. One case cannot establish the risk from ordinary soy intake.</p>
             <ul>
-              <li><a href="https://pubmed.ncbi.nlm.nih.gov/33383165/">Reed and colleagues · meta-analysis of clinical studies (2021)</a></li>
-              <li><a href="https://pubmed.ncbi.nlm.nih.gov/18558591/">Martinez and Lewi · single case report on breast enlargement (2008)</a></li>
+              <li><a href="https://pubmed.ncbi.nlm.nih.gov/33383165/" target="_blank" rel="noopener noreferrer">Reed and colleagues · meta-analysis of clinical studies (2021)</a></li>
+              <li><a href="https://pubmed.ncbi.nlm.nih.gov/18558591/" target="_blank" rel="noopener noreferrer">Martinez and Lewi · single case report on breast enlargement (2008)</a></li>
             </ul>
           </div>
         </details>
         <details>
           <summary>Can you get enough iron from plants?</summary>
           <div class="evidence-answer">
-            <p><strong>Yes, a well-planned vegan diet can provide enough iron.</strong> Include foods like dal, chana, rajma, tofu, or iron-fortified cereals regularly. Vitamin C from lemon, tomatoes, or guava helps your body absorb more of the iron in that meal.</p>
-            <p><strong>What happens in the body?</strong> Absorption tells you how much iron makes it into the body. Iron stores tell you how much the body has in reserve. When those reserves run low, you can have iron deficiency, which can eventually lead to anemia. In a randomized trial, women with low iron stores who ate beans bred to contain more iron improved their iron stores and hemoglobin more than women who ate standard beans.</p>
-            <p><strong>What about heme iron?</strong> Meat, poultry, and seafood contain heme iron, which is generally easier to absorb than the nonheme iron in plants. A large study that followed people over time linked higher heme iron intake with more cases of type 2 diabetes. The study shows a link, and whether heme iron itself caused that difference remains uncertain.</p>
+            <p><strong>Yes, a well-planned vegan diet can provide enough iron.</strong> Major nutrition authorities—including the Academy of Nutrition and Dietetics (Raj et al., 2025) and the UK NHS—confirm that a well-planned vegan diet meets adult iron needs. Systematic reviews such as Bakaloudi et al. (2021) show that vegans often consume as much or more total dietary iron than meat-eaters, and reviews by Pawlak et al. (2018) and Neufingerl &amp; Eilander (2022) report that actual <strong>iron-deficiency anemia</strong> rates in well-nourished vegans are similar to omnivores.</p>
+            <p><strong>Why are iron stores (ferritin) often lower?</strong> Plants contain non-heme iron, which is absorbed more selectively than the heme iron in meat. In a meta-analysis by Haider et al. (2018), vegetarians and vegans had lower <strong>serum ferritin</strong> (iron reserves) than meat-eaters—yet usually still within the normal, healthy range. When reserves are leaner, the body naturally <strong>upregulates non-heme iron absorption</strong> from plant foods, while avoiding excessively high iron stores (which Haider et al. note may carry health risks). Meanwhile, a large cohort study (Wang et al., 2024) linked higher heme-iron intake from meat with a higher risk of type 2 diabetes (an observational link, not proven causation), and a randomized trial (Haas et al., 2016) showed that iron-rich beans improved both ferritin and hemoglobin in women with low iron stores.</p>
+            <p><strong>How to get plenty of iron on an Indian vegan diet:</strong> Eat dal, chana, rajma, tofu, soy, seeds, and leafy greens regularly. Squeeze <strong>lemon</strong> or pair meals with tomatoes, amla, or guava (vitamin C) to boost absorption; <strong>soak or sprout</strong> dals and grains to lower phytates; and avoid <strong>tea or coffee</strong> for about an hour around meals. Anyone with higher iron needs—such as during pregnancy, heavy periods, or persistent fatigue—can check their <strong>CBC and serum ferritin</strong> with a doctor and use fortified foods or a supplement if needed, regardless of diet.</p>
             <ul>
-              <li><a href="https://ods.od.nih.gov/factsheets/Iron-HealthProfessional/">NIH · iron absorption guidance</a></li>
-              <li><a href="https://pubmed.ncbi.nlm.nih.gov/27358417/">Haas and colleagues · randomized trial of iron-rich beans (2016)</a></li>
-              <li><a href="https://www.nature.com/articles/s42255-024-01109-5">Wang and colleagues · heme iron and type 2 diabetes (2024)</a></li>
+              <li><a href="https://pubmed.ncbi.nlm.nih.gov/39923894/" target="_blank" rel="noopener noreferrer">Raj et al. · Academy of Nutrition and Dietetics position paper (2025)</a></li>
+              <li><a href="https://pubmed.ncbi.nlm.nih.gov/33341313/" target="_blank" rel="noopener noreferrer">Bakaloudi et al. · systematic review of vegan diet intake &amp; adequacy (2021)</a></li>
+              <li><a href="https://pubmed.ncbi.nlm.nih.gov/30783404/" target="_blank" rel="noopener noreferrer">Pawlak et al. · review of iron status in vegetarian adults (2018)</a></li>
+              <li><a href="https://pubmed.ncbi.nlm.nih.gov/27880062/" target="_blank" rel="noopener noreferrer">Haider et al. · systematic review &amp; meta-analysis on iron status (2018)</a></li>
+              <li><a href="https://pubmed.ncbi.nlm.nih.gov/35010904/" target="_blank" rel="noopener noreferrer">Neufingerl &amp; Eilander · systematic review of nutrient intake and status (2022)</a></li>
+              <li><a href="https://pubmed.ncbi.nlm.nih.gov/27358417/" target="_blank" rel="noopener noreferrer">Haas et al. · randomized trial of iron-rich beans (2016)</a></li>
+              <li><a href="https://www.nature.com/articles/s42255-024-01109-5" target="_blank" rel="noopener noreferrer">Wang et al. · heme iron and type 2 diabetes (2024)</a></li>
+              <li><a href="https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/the-vegan-diet/" target="_blank" rel="noopener noreferrer">NHS · practical vegan nutrition guidance</a></li>
+              <li><a href="https://ods.od.nih.gov/factsheets/Iron-HealthProfessional/" target="_blank" rel="noopener noreferrer">NIH · iron absorption guidance</a></li>
             </ul>
           </div>
         </details>
@@ -122,8 +139,8 @@
           <div class="evidence-answer">
             <p>Plan a reliable source of B12 from fortified foods or a supplement. A review also found that intake or nutrient status for vitamin D, iodine, calcium, zinc, and iron was often lower in people eating plant-based diets. Those group averages can help you plan meals. They cannot tell you whether you personally have a deficiency.</p>
             <ul>
-              <li><a href="https://pubmed.ncbi.nlm.nih.gov/35010904/">Neufingerl and Eilander · systematic review of nutrient intake and status (2022)</a></li>
-              <li><a href="https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/the-vegan-diet/">NHS · practical vegan nutrition guidance</a></li>
+              <li><a href="https://pubmed.ncbi.nlm.nih.gov/35010904/" target="_blank" rel="noopener noreferrer">Neufingerl and Eilander · systematic review of nutrient intake and status (2022)</a></li>
+              <li><a href="https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/the-vegan-diet/" target="_blank" rel="noopener noreferrer">NHS · practical vegan nutrition guidance</a></li>
             </ul>
           </div>
         </details>
@@ -131,7 +148,7 @@
           <summary>What about cholesterol and heart health?</summary>
           <div class="evidence-answer">
             <p>A meta-analysis of randomized trials found that vegetarian and vegan diets, pooled together, lowered LDL cholesterol by about 0.30 mmol/L on average compared with omnivorous diets. The trials measured blood markers. The review did not establish how many heart attacks those diets might prevent.</p>
-            <ul><li><a href="https://pubmed.ncbi.nlm.nih.gov/37226630/">Koch and colleagues · meta-analysis of 30 randomized trials (2023)</a></li></ul>
+            <ul><li><a href="https://pubmed.ncbi.nlm.nih.gov/37226630/" target="_blank" rel="noopener noreferrer">Koch and colleagues · meta-analysis of 30 randomized trials (2023)</a></li></ul>
           </div>
         </details>
       </div>
@@ -140,15 +157,15 @@
     <section class="join" aria-labelledby="join">
       <h2 id="join">Talk to us or join outreach</h2>
       <p lang="hi">कोई सवाल है या वाराणसी में अभियान से जुड़ना चाहते हैं? हमें संदेश भेजें।</p>
-      <p>If you’re exploring veganism, want to meet other vegans, or just want to say hello, I’d love to hear from you. You can also reach out to the Ahimsa Tribe to join us for outreach in Varanasi.</p>
+      <p>If you’re exploring veganism, want to meet other vegans, or just want to say hello, we’d love to hear from you. Reach out to the Ahimsa Tribe to ask a question or join us for outreach in Varanasi.</p>
       <ul>
-        <li><a class="link" href="https://wa.me/916389829920"><strong>Message me on WhatsApp</strong><small>+91 63898 29920</small></a></li>
-        <li><a class="link" href="tel:+916389829920"><strong>Call me</strong><small>+91 63898 29920</small></a></li>
-        <li><a class="link" href="https://www.instagram.com/theahimsatribe/"><strong>Message @theahimsatribe</strong><small>Ask a question or join us on the street in Varanasi</small></a></li>
+        <li><a class="link" href="https://wa.me/916389829920?text=Hi%2C%20I%20scanned%20the%20Ahimsa%20card%20and%20wanted%20to%20connect." target="_blank" rel="noopener noreferrer"><strong>Message us on WhatsApp</strong><small>+91 63898 29920 · <span lang="hi">व्हाट्सऐप पर संदेश भेजें</span></small></a></li>
+        <li><a class="link" href="tel:+916389829920"><strong>Call us</strong><small>+91 63898 29920 · <span lang="hi">कॉल करें</span></small></a></li>
+        <li><a class="link" href="https://www.instagram.com/theahimsatribe/" target="_blank" rel="noopener noreferrer"><strong>Message @theahimsatribe</strong><small>Ask a question or join us on the street in Varanasi · <span lang="hi">सवाल पूछें या आउटरीच से जुड़ें</span></small></a></li>
       </ul>
     </section>
     <footer>
-      <a class="link print-card" href="files/ahimsa-english-tear-off-print.pdf" download><strong>Download the Ahimsa outreach card</strong><small>A7 landscape · 105 × 74 mm · print at 100%</small></a>
+      <a class="link print-card" href="files/ahimsa-english-tear-off-print.pdf" download><strong>Download the Ahimsa outreach card</strong><small>A7 landscape · 105 × 74 mm · print at 100% · <span lang="hi">प्रिंट करने के लिए कार्ड डाउनलोड करें</span></small></a>
     </footer>
   </main>
 </body>
